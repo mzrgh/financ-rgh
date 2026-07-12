@@ -7,6 +7,8 @@ const links = [
   { href: "/activos", label: "Activos" },
   { href: "/importar", label: "Importar CSV" },
   { href: "/snapshots", label: "Snapshots" },
+  { href: "/vencimientos", label: "Vencimientos" },
+  { href: "/rentabilidad", label: "Rentabilidad" },
 ];
 
 export function Nav() {
